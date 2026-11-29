@@ -320,7 +320,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/ff2a3b/perarasu2713" alt="Contribution chart" />
+<img width="100%" src="https://ghchart.rshah.org/ff2a3b/perarasu2713?bg=0a0a0f" alt="Contribution chart" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=perarasu2713&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=ff2a3b&text_color=e5e7eb&langs_count=8" alt="Top languages" />
 
 <br/><br/>
