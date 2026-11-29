@@ -14,7 +14,7 @@
 <a href="https://perarasu-portfolio.vercel.app/Perarasu_M_Resume.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_RESUME-View_PDF-a31515?style=for-the-badge&labelColor=0a0a0f" alt="Resume" /></a>
 
 <a href="https://www.linkedin.com/in/perarasu-m-9156b7309"><img src="https://img.shields.io/badge/LINKEDIN-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:arasumnps2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=arasumnps2005@gmail.com&su=Hello%20Perarasu"><img src="https://img.shields.io/badge/EMAIL-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/>
 
@@ -366,7 +366,7 @@ currently:
 
 I'm open to learning from engineers, collaborating on useful projects and exploring internship and full-time opportunities.
 
-<a href="mailto:arasumnps2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-Contact-ff2a3b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" alt="Email me" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=arasumnps2005@gmail.com&su=Hello%20Perarasu"><img src="https://img.shields.io/badge/EMAIL-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/perarasu-m-9156b7309"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://perarasu-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-a31515?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0f" alt="Portfolio" /></a>
 <a href="https://perarasu-portfolio.vercel.app/Perarasu_M_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-Download-ff2a3b?style=for-the-badge&labelColor=0a0a0f" alt="Resume" /></a>
