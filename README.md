@@ -320,9 +320,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=perarasu2713&bg_color=0a0a0f&color=e5e7eb&line=ff2a3b&point=ffffff&area=true&area_color=a31515&hide_border=true" alt="Contribution activity graph" />
-
-<img height="165" src="https://streak-stats.demolab.com?user=perarasu2713&theme=transparent&hide_border=true&ring=ff2a3b&fire=ff5a6b&currStreakLabel=ff2a3b&currStreakNum=ffffff&sideNums=ffffff&sideLabels=e5e7eb&dates=9ca3af" alt="Contribution streak" />
+<img width="100%" src="https://ghchart.rshah.org/ff2a3b/perarasu2713" alt="Contribution chart" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=perarasu2713&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=ff2a3b&text_color=e5e7eb&langs_count=8" alt="Top languages" />
 
 <br/><br/>
