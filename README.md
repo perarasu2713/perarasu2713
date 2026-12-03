@@ -5,12 +5,13 @@
 <br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FF2A3B&center=true&vCenter=true&width=860&lines=Beyond+code.+Into+intelligence.;I+build+real-time+computer+vision+systems.;Full-stack+apps+with+Python%2C+React+%26+Node.js.;Exploring+LLMs%2C+RAG%2C+AI+agents+%26+fine-tuning.;1%2C000%2B+problems+solved+on+SkillRack." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FF2A3B&center=true&vCenter=true&width=860&lines=Beyond+code.+Into+intelligence.;I+build+real-time+computer+vision+systems.;I+ship+full-stack+products%3A+React%2C+Node%2C+MongoDB%2C+live+on+the+web.;Exploring+LLMs%2C+RAG%2C+AI+agents+%26+fine-tuning.;1%2C000%2B+problems+solved+on+SkillRack." alt="Animated introduction" />
 </a>
 
 <br/><br/>
 
 <a href="https://perarasu-portfolio.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_LIVE_PORTFOLIO-Explore_my_work-ff2a3b?style=for-the-badge&labelColor=0a0a0f" alt="Live portfolio" /></a>
+<a href="https://smart-finance-tracker-1aki.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%92%B0_LIVE_APP-Smart_Finance_Tracker-2563eb?style=for-the-badge&labelColor=0a0a0f" alt="Live app" /></a>
 <a href="https://perarasu-portfolio.vercel.app/Perarasu_M_Resume.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_RESUME-View_PDF-a31515?style=for-the-badge&labelColor=0a0a0f" alt="Resume" /></a>
 
 <a href="https://www.linkedin.com/in/perarasu-m-9156b7309"><img src="https://img.shields.io/badge/LINKEDIN-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -34,12 +35,13 @@
 
 Hey, I'm **Perarasu M** 👋
 
-I'm a **B.Tech Information Technology** student at **St. Joseph's College of Engineering, Chennai** (2023 – 2027), and I build intelligent, real-world software: from **real-time computer vision systems** to **full-stack web applications**.
+I'm a **B.Tech Information Technology** student at **St. Joseph's College of Engineering, Chennai** (2023 – 2027), and I build intelligent, real-world software: from **real-time computer vision systems** to **full-stack web products that are live on the internet**.
 
-My daily toolkit is **Python, Flask, React and Node.js**, and I'm now going deeper into **LLMs, RAG, AI agents and parameter-efficient fine-tuning (LoRA / QLoRA)**. I like turning ideas into reliable, scalable products that solve actual problems.
+My daily toolkit is **Python, Flask, React and Node.js**, and I'm now going deeper into **LLMs, RAG, AI agents and parameter-efficient fine-tuning (LoRA / QLoRA)**. I like turning ideas into reliable, scalable products that solve actual problems, and then deploying them so anyone can use them.
 
 - 🎓 **CGPA 8.19** · B.Tech Information Technology
 - 🧠 Computer vision · Generative AI · Backend engineering
+- 🚀 Shipped a **deployed MERN finance platform** (Vercel · Render · MongoDB Atlas)
 - 🧩 **1,000+** coding problems solved on SkillRack
 - 🏆 Winner, Application Development event: **VISION2WEB 2026**
 - 🎖️ **NPTEL Elite** certified in Mobile VR and AI
@@ -62,6 +64,7 @@ const perarasu = {
   location:   "Chennai, India",
   education:  "B.Tech IT @ St. Joseph's College of Engineering (2023 – 2027)",
   languages:  ["Python", "Java", "JavaScript"],
+  shipped:    ["Smart Finance Tracker (live MERN product)", "Interactive 3D portfolio (live)"],
   building:   ["Real-time computer vision systems", "MERN & Flask applications"],
   learning:   ["Hugging Face Transformers", "SFT · PEFT", "LoRA · QLoRA"],
   philosophy: "Build with purpose. Keep learning. Ship useful things.",
@@ -71,7 +74,38 @@ const perarasu = {
 
 ---
 
-## `03` &nbsp;Selected engineering work
+## `03` &nbsp;Featured project: Smart Finance Tracker
+
+<div align="center">
+
+<a href="https://smart-finance-tracker-1aki.vercel.app">
+  <img src="https://raw.githubusercontent.com/perarasu2713/Smart_Finance_Tracker/main/docs/screenshots/dashboard.png" width="92%" alt="Smart Finance Tracker dashboard" />
+</a>
+
+<br/><br/>
+
+<a href="https://smart-finance-tracker-1aki.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%9A%80_OPEN_LIVE_APP-smart--finance--tracker-2563eb?style=for-the-badge&labelColor=0a0a0f" alt="Open live app" /></a>
+<a href="https://github.com/perarasu2713/Smart_Finance_Tracker"><img src="https://img.shields.io/badge/SOURCE_CODE-Repository-a31515?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0f" alt="Source code" /></a>
+
+</div>
+
+<br/>
+
+**A complete personal-finance platform** that turns everyday expenses into budgets, goals, forecasts and a net-worth balance sheet, deployed end to end.
+
+| | |
+|---|---|
+| **Track** | Expenses with search, filter and sort · income and savings rate · CSV export · spending calendar |
+| **Plan** | Monthly budget with early warnings · savings goals · bills and subscriptions with due-date alerts |
+| **Understand** | 0–100 financial health score · plain-English finance assistant · what-if **Forecast Studio** · **Money Flow** Sankey diagram · monthly **PDF reports** with audit flags |
+| **Grow** | **Net Worth tracker**: assets vs liabilities, monthly trend, debt ratio, emergency-fund runway |
+| **Experience** | Guided 18-step onboarding tour · `Ctrl + K` command palette · responsive from 320 px phones to 2560 px screens |
+
+**Engineering:** React 18 · Node.js · Express · MongoDB Atlas · JWT auth · bcrypt · Chart.js · REST API with per-user data isolation · deployed on **Vercel + Render + MongoDB Atlas** with continuous deployment from GitHub.
+
+---
+
+## `04` &nbsp;Selected engineering work
 
 <div align="center">
 
@@ -103,23 +137,25 @@ A driver monitoring system that reads facial landmarks with **MediaPipe Face Mes
 </td>
 <td width="50%" valign="top">
 
-### 💰 Smart Personal Finance Tracker
+### 💰 Smart Finance Tracker
 
-**Full-stack MERN application**
+**Full-stack MERN product · live in production**
 
-A finance app that turns spending into insight: it tracks income and expenses and shows patterns on a responsive dashboard.
+Budgets, goals, bills, forecasting, net worth and reports in one responsive dashboard, with a guided tour so anyone can use it on day one.
 
 **Built with**
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Chart.js` `JWT` `REST APIs`
+`React.js` `Node.js` `Express.js` `MongoDB Atlas` `Chart.js` `JWT` `REST APIs` `Vercel` `Render`
 
-- Income and expense tracking
-- Interactive Chart.js financial summaries and expense breakdowns
-- REST API backend on Node.js and Express.js
-- MongoDB storage for users and transactions
-- JWT authentication
-- Personalised spending insights
+- 15+ feature modules behind one authenticated dashboard
+- Interactive charts, custom SVG Sankey diagram, PDF reports
+- Natural-language assistant that adds expenses from a sentence
+- Per-user data isolation and CORS-restricted API
+- CI-clean builds and automatic deploys on every push
 
+<a href="https://smart-finance-tracker-1aki.vercel.app">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Open_app-2563eb?style=for-the-badge&labelColor=0a0a0f" alt="Live demo" />
+</a>
 <a href="https://github.com/perarasu2713/Smart_Finance_Tracker">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-Repository-a31515?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0f" alt="View project" />
 </a>
@@ -177,7 +213,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 ---
 
-## `04` &nbsp;Technical toolkit
+## `05` &nbsp;Technical toolkit
 
 <div align="center">
 
@@ -211,6 +247,8 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
 <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
 
 <img src="https://img.shields.io/badge/GEN_AI-LLMs_%7C_Prompt_Engineering_%7C_RAG_%7C_AI_Agents_%7C_Function_Calling-a31515?style=flat-square" alt="Generative AI" />
 <img src="https://img.shields.io/badge/APIs-REST_%7C_JWT_%7C_LLM_API_Integration-34495E?style=flat-square" alt="APIs" />
@@ -238,7 +276,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 ---
 
-## `05` &nbsp;Experience
+## `06` &nbsp;Experience
 
 <table>
 <tr>
@@ -275,7 +313,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 </tr>
 </table>
 
-## `06` &nbsp;Education
+## `07` &nbsp;Education
 
 | Institution | Programme | Years | Score |
 |---|---|---|---|
@@ -284,7 +322,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 ---
 
-## `07` &nbsp;Achievements & credentials
+## `08` &nbsp;Achievements & credentials
 
 <div align="center">
 
@@ -304,7 +342,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 <sub>All certificates are also shown in the [Certificates section of my portfolio](https://perarasu-portfolio.vercel.app/#certifications).</sub>
 
-## `08` &nbsp;Coding profiles
+## `09` &nbsp;Coding profiles
 
 <div align="center">
 
@@ -316,7 +354,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 ---
 
-## `09` &nbsp;GitHub activity
+## `10` &nbsp;GitHub activity
 
 <div align="center">
 
@@ -335,10 +373,13 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 ---
 
-## `10` &nbsp;Current direction
+## `11` &nbsp;Current direction
 
 ```yaml
 currently:
+  shipped:
+    - Smart Finance Tracker, a live MERN product on Vercel, Render and MongoDB Atlas
+    - Interactive 3D portfolio on Vercel
   building:
     - Real-time computer vision systems
     - Full-stack applications (MERN and Flask)
@@ -351,14 +392,14 @@ currently:
     - Supervised and parameter-efficient fine-tuning (SFT, PEFT, LoRA, QLoRA)
   strengthening:
     - Data structures and algorithms
-    - Backend engineering
+    - Backend engineering, testing and API security
   open_to:
     - Software engineering and AI internships
     - Full-time roles in AI and backend development
     - Technical collaborations
 ```
 
-## `11` &nbsp;Let's connect
+## `12` &nbsp;Let's connect
 
 <div align="center">
 
