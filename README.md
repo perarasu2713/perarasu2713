@@ -12,6 +12,7 @@
 
 <a href="https://perarasu-portfolio.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_LIVE_PORTFOLIO-Explore_my_work-ff2a3b?style=for-the-badge&labelColor=0a0a0f" alt="Live portfolio" /></a>
 <a href="https://smart-finance-tracker-1aki.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%92%B0_LIVE_APP-Smart_Finance_Tracker-2563eb?style=for-the-badge&labelColor=0a0a0f" alt="Live app" /></a>
+<a href="https://neurodrive-ai-715536387364.asia-south1.run.app/"><img src="https://img.shields.io/badge/%F0%9F%9A%97_LIVE_APP-NeuroDrive_AI-16a34a?style=for-the-badge&labelColor=0a0a0f" alt="NeuroDrive AI live" /></a>
 <a href="https://perarasu-portfolio.vercel.app/Perarasu_M_Resume.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_RESUME-View_PDF-a31515?style=for-the-badge&labelColor=0a0a0f" alt="Resume" /></a>
 
 <a href="https://www.linkedin.com/in/perarasu-m-9156b7309"><img src="https://img.shields.io/badge/LINKEDIN-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -21,7 +22,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=perarasu2713&style=for-the-badge&color=a31515&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/perarasu2713?style=for-the-badge&color=ff2a3b&labelColor=0a0a0f&label=FOLLOWERS" alt="Followers" />
-<img src="https://img.shields.io/github/stars/perarasu2713?style=for-the-badge&color=a31515&labelColor=0a0a0f&label=TOTAL+STARS" alt="Stars" />
+<img src="https://img.shields.io/github/last-commit/perarasu2713/Smart_Finance_Tracker?style=for-the-badge&color=a31515&labelColor=0a0a0f&label=LAST+COMMIT" alt="Last commit" />
 
 </div>
 
@@ -52,7 +53,19 @@ My daily toolkit is **Python, Flask, React and Node.js**, and I'm now going deep
 
 ## `02` &nbsp;At a glance
 
-<img src="https://github-readme-stats.vercel.app/api?username=perarasu2713&show_icons=true&hide_border=true&bg_color=0a0a0f&title_color=ff2a3b&icon_color=ff5a6b&text_color=e5e7eb&ring_color=ff2a3b&rank_icon=github" width="100%" alt="GitHub stats" />
+<img src="https://img.shields.io/badge/CGPA-8.19-ff2a3b?style=for-the-badge&labelColor=0a0a0f" alt="CGPA" />
+<img src="https://img.shields.io/badge/SKILLRACK-1%2C000%2B_SOLVED-a31515?style=for-the-badge&labelColor=0a0a0f" alt="SkillRack" />
+<img src="https://img.shields.io/badge/PRODUCTS_LIVE-2-2563eb?style=for-the-badge&labelColor=0a0a0f" alt="Live products" />
+<img src="https://img.shields.io/badge/INTERNSHIPS-2_COMPLETED-34495E?style=for-the-badge&labelColor=0a0a0f" alt="Internships" />
+<img src="https://img.shields.io/badge/CERTIFICATIONS-5-ff5a6b?style=for-the-badge&labelColor=0a0a0f" alt="Certifications" />
+
+<br/>
+
+**🔴 Live right now**
+
+- 🚗 [NeuroDrive AI](https://neurodrive-ai-715536387364.asia-south1.run.app/): real-time driver monitoring
+- 💰 [Smart Finance Tracker](https://smart-finance-tracker-1aki.vercel.app): full-stack MERN product
+- 🌐 [3D Portfolio](https://perarasu-portfolio.vercel.app): interactive Three.js site
 
 </td>
 </tr>
@@ -130,6 +143,9 @@ A driver monitoring system that reads facial landmarks with **MediaPipe Face Mes
 - GPS tracking, Telegram emergency alerts with Gmail SMTP fallback
 - Emergency contact management and alert history
 
+<a href="https://neurodrive-ai-715536387364.asia-south1.run.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Open_app-16a34a?style=for-the-badge&labelColor=0a0a0f" alt="Live demo" />
+</a>
 <a href="https://github.com/perarasu2713/AI_Diver_Drowsiness_Detection">
   <img src="https://img.shields.io/badge/VIEW_PROJECT-Repository-ff2a3b?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0f" alt="View project" />
 </a>
@@ -359,8 +375,6 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 <div align="center">
 
 <img width="100%" src="https://ghchart.rshah.org/ff2a3b/perarasu2713?bg=0a0a0f" alt="Contribution chart" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=perarasu2713&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=ff2a3b&text_color=e5e7eb&langs_count=8" alt="Top languages" />
-
 <br/><br/>
 
 <picture>
