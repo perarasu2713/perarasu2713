@@ -28,7 +28,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?color_snake=#ff2a3b&color_dots=#161b22,#5c0a12,#a31515,#e0213a,#ff5a6b
             dist/github-contribution-grid-snake.svg?color_snake=#a31515&color_dots=#ebedf0,#ffc9cf,#ff8a96,#e0213a,#a31515
 
-      - name: Publish snake to output branch
+      - name: Publish snake to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
