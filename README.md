@@ -57,7 +57,7 @@ My daily toolkit is **Python, Flask, React and Node.js**, and I'm now going deep
 <img src="https://img.shields.io/badge/SKILLRACK-1%2C000%2B_SOLVED-a31515?style=for-the-badge&labelColor=0a0a0f" alt="SkillRack" />
 <img src="https://img.shields.io/badge/PRODUCTS_LIVE-2-2563eb?style=for-the-badge&labelColor=0a0a0f" alt="Live products" />
 <img src="https://img.shields.io/badge/INTERNSHIPS-2_COMPLETED-34495E?style=for-the-badge&labelColor=0a0a0f" alt="Internships" />
-<img src="https://img.shields.io/badge/CERTIFICATIONS-5-ff5a6b?style=for-the-badge&labelColor=0a0a0f" alt="Certifications" />
+<img src="https://img.shields.io/badge/CERTIFICATIONS-6-ff5a6b?style=for-the-badge&labelColor=0a0a0f" alt="Certifications" />
 
 <br/>
 
@@ -334,6 +334,7 @@ My **[live portfolio](https://perarasu-portfolio.vercel.app)** is built from scr
 
 | Certification | Organisation | Credential |
 |---|---|---|
+| Database Solutions Expert (Digital Skills Readiness Program) | Wipro TalentNext | [View certificate](https://drive.google.com/file/d/1o8Fr-wyxdVTC3SBPusmQQRWB64dATrbj/view?usp=drive_link) |
 | Data Science Professional | Oracle University | [View certificate](https://drive.google.com/file/d/19YxeR0D5MAzerj3ivjB763jMuyTNwU8R/view?usp=drivesdk) |
 | Mobile Virtual Reality and Artificial Intelligence · **Elite** | NPTEL | [View certificate](https://drive.google.com/file/d/1BRJabJ8yfSIGgpjID_Ouyvnc-tBlxVjE/view?usp=drivesdk) |
 | Python for Data Science | BIG-SI-BUCKS | [View certificate](https://drive.google.com/file/d/1y98WD6miKlVwAgFZ36vCtiDFuspIZ3N9/view?usp=sharing) |
