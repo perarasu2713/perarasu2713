@@ -178,23 +178,7 @@ Budgets, goals, bills, forecasting, net worth and reports in one responsive dash
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
 
-### 🧠 NeuroVision AI
-
-**Brain MRI image classification with deep learning**
-
-A CNN-based workflow for brain MRI classification covering image preprocessing, model training and Grad-CAM visualisations.
-
-`Python` `TensorFlow` `Keras` `CNN` `Flask` `Grad-CAM`
-
-<a href="https://github.com/perarasu2713?tab=repositories">
-  <img src="https://img.shields.io/badge/FIND_PROJECT-My_repositories-ff2a3b?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0f" alt="Find project" />
-</a>
-
-</td>
-</tr>
 </table>
 
 </div>
